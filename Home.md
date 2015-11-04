@@ -1,3 +1,5 @@
+**Note: This is not working yet, WIP on `rework` branch.**
+
 # Contribution
 
 If you create a new type (and/or setup) that may be useful to others and you agree to the license-conditions, don't mind sending a Pull Request containing your changes.
