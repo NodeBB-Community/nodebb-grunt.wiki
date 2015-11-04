@@ -1,6 +1,6 @@
 **Note: This is not working yet, WIP on `rework` branch.**
 
-This is an example workflow for any modules:
+This is an example workflow for any custom module (plugin/theme/widget/etc.).
 
 # Creation
 
