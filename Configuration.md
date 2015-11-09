@@ -36,7 +36,7 @@ All paths are relative to the root-directory of nodebb-grunt-development.
 Within the *publish.json* we store the following:
 
 * `source` - `[{command object}]` - Commands to execute when publishing within source-code root.
-* `distribute` - `[{command object}]` - Commands to execute when publishing within distribution root.
+* `distribution` - `[{command object}]` - Commands to execute when publishing within distribution root.
 
 A `{command object}` is defined as following:
 
