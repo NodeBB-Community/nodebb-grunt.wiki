@@ -5,6 +5,13 @@
 To overwrite any default configuration it's recommended to create a file suffixed by `.local.json` - such as *license.local.json* or *meta.local.json*.
 This way they don't get tracked by `git`.
 
+## git
+
+Within the *git.json* we store the following:
+
+* `providers.*` - Any providers to select from while `grunt init`.
+* `defaultProvider` - The default provider to pre-select within `grunt init`.
+
 ## licenses
 
 The *licenses.json* contains a list of licenses to select while `grunt init` to be used within the new module.
@@ -28,9 +35,15 @@ All paths are relative to the root-directory of nodebb-grunt-development.
 
 Within the *publish.json* we store the following:
 
-* `git.beforeCommit` - A command to call within `grunt publish` before `git commit` gets called.
-* `git.provider.*` - Any providers to select from while `grunt init`.
-* `git.defaultProvider` - The default provider to pre-select within `grunt init`.
+* `source` - `[{command object}]` - Commands to execute when publishing within source-code root.
+* `distribute` - `[{command object}]` - Commands to execute when publishing within distribution root.
+
+A `{command object}` is defined as following:
+
+* `cmd` - `string` - Command to execute (e.g. `"git"`)
+* `args` - `[string]` - Arguments to pass (e.g. `["add", "-u"]`)
+
+The commands may also be set module-specific within their info files (*/modules/my-module.json*).
 
 # Advanced configuration
 
