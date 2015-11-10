@@ -18,7 +18,7 @@ The *licenses.json* contains a list of licenses to select while `grunt init` to 
 
 ## meta
 
-The *meta.json* contains a few default values for `grunt init` to be added into the *package.json* of the new module.
+The *meta.json* contains a few (default) values for the meta-replace task while `grunt init`.
 
 ## paths
 
