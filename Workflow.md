@@ -4,7 +4,8 @@ This is an example workflow for any custom module (plugin/theme/widget/etc.).
 
 # Creation
 
-Create a new module if needed by `grunt init`.
+ * Create a new module if needed by `grunt init`.
+ * Remove sample data that is not needed by your purpose.
 
 # Working cycle
 
