@@ -1,5 +1,3 @@
-**Note: This is not working yet, WIP on `rework` branch.**
-
 # Basic configuration
 
 To overwrite any default configuration it's recommended to create a file suffixed by `.local.json` - such as *license.local.json* or *meta.local.json*.
