@@ -1,6 +1,6 @@
-**Note: This is not working yet, WIP on `rework` branch.**
-
 This is an example workflow for any custom module (plugin/theme/widget/etc.).
+
+TODO overwork with bash script `./g`
 
 # Creation
 
