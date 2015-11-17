@@ -21,6 +21,8 @@ However it is recommended to use the alias `./g my-module e` for both in series 
 
 # Grunt tasks
 
+If you either have no bash to use or prefer to use grunt for whatever reason, you can use the plain grunt tasks.
+
 ## Creation
 
  * Create a new module if needed by `grunt init`.
